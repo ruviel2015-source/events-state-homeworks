@@ -1,0 +1,41 @@
+﻿.app {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.portfolio {
+  max-width: 960px;
+  width: 100%;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.filter-btn.active {
+  background: #555;
+  color: #fff;
+  border-color: #555;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.project-card img {
+  width: 100%;
+  display: block;
+}
